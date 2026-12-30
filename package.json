@@ -1,0 +1,1 @@
+{"license":"AGPL-3.0-or-later","name":"lille-sign","private":true,"scripts":{"start":"node src/server.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
